@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button class="filter-btn" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="animal">Animal</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery">
+    <img src="Img/nature1.jpeg" alt="Nature 1" data-category="nature">
+    <img src="Img/Nature 2.jpeg" alt="Nature 2" data-category="nature">
+    <img src="Img/City 1.jpeg" alt="City 1" data-category="city">
+    <img src="Img/City 2.jpeg" alt="City 2" data-category="city">
+    <img src="Img/animal 1.jpeg" alt="Animal 1" data-category="animal">
+    <img src="Img/animal 2.jpeg" alt="Animal 2" data-category="animal">
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <a class="prev">&#10094;</a>
+    <a class="next">&#10095;</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
